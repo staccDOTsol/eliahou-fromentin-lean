@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # eliahou-fromentin-lean
 
 Standalone, zero-import Lean `4.37.1` formalization of the exact algebraic identities, concrete `m = 14` counterexample pair `(S, T)`, Theorem 5.1 shifted `W_0 - rho` identity, and base-4 `B_3` witness family for every `e_L >= 3` from `arXiv:2612.42217` (Neil Panse, *"Cubic Shadows, Eliahou Numbers, and Wilf's Conjecture"*, December 25, 2026).
